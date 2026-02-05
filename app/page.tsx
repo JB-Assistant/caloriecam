@@ -3,10 +3,10 @@
 import React, { useMemo } from 'react';
 import Link from 'next/link';
 import { Plus, ChevronRight } from 'lucide-react';
-import { CalorieProgress } from '../components/CalorieProgress';
-import { MacroSummary } from '../components/MacroSummary';
-import { FoodEntryCard } from '../components/FoodEntryCard';
-import { useStorage } from '../hooks/useStorage';
+import { CalorieProgress } from '@/app/components/CalorieProgress';
+import { MacroSummary } from '@/app/components/MacroSummary';
+import { FoodEntryCard } from '@/app/components/FoodEntryCard';
+import { useStorage } from '@/app/hooks/useStorage';
 
 export default function Dashboard() {
   const {
